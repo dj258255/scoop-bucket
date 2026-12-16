@@ -1,15 +1,15 @@
 {
-    "version": "0.137.0",
+    "version": "0.138.0",
     "description": "A Ghostty-like terminal emulator written in Rust",
     "homepage": "https://github.com/dj258255/kkaebi",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dj258255/kkaebi/releases/download/v0.137.0/kkaebi-0.137.0-windows-x86_64.zip",
-            "hash": "93cd4d78b292f7a04881318f25e8f248be5e6fe5cc5ebfc3deb00fc70c6dddfe"
+            "url": "https://github.com/dj258255/kkaebi/releases/download/v0.138.0/kkaebi-0.138.0-windows-x86_64.zip",
+            "hash": "6e26b97ba7c9a0f863b0c52b805a676b39084bae10ce2b82da47c8d240c7290d"
         }
     },
-    "extract_dir": "kkaebi-0.137.0-windows-x86_64",
+    "extract_dir": "kkaebi-0.138.0-windows-x86_64",
     "bin": [
         "kkaebi.exe",
         "btctl.exe"
