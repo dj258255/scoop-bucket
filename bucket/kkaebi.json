@@ -1,15 +1,15 @@
 {
-    "version": "0.139.0",
+    "version": "0.140.0",
     "description": "A terminal emulator written in Rust",
     "homepage": "https://github.com/dj258255/kkaebi",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dj258255/kkaebi/releases/download/v0.139.0/kkaebi-0.139.0-windows-x86_64.zip",
-            "hash": "076ba4b3ff66b20c4de6c84c3b66a4d2df95db9b27738359c8c47ab118b618ea"
+            "url": "https://github.com/dj258255/kkaebi/releases/download/v0.140.0/kkaebi-0.140.0-windows-x86_64.zip",
+            "hash": "d90fbfe9e606aca14a0c72c42277ac9c16793eec8d8cd8dea1381074a5d99fdc"
         }
     },
-    "extract_dir": "kkaebi-0.139.0-windows-x86_64",
+    "extract_dir": "kkaebi-0.140.0-windows-x86_64",
     "bin": [
         "kkaebi.exe",
         "btctl.exe"
